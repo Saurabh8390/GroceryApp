@@ -1,0 +1,867 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0413F7CF2EF2A508007A44D2 /* ProductViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0413F7CE2EF2A508007A44D2 /* ProductViewController.swift */; };
+		0413F7D22EF2A6B4007A44D2 /* ProductTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0413F7D02EF2A6B4007A44D2 /* ProductTableViewCell.swift */; };
+		0413F7D32EF2A6B4007A44D2 /* ProductTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0413F7D12EF2A6B4007A44D2 /* ProductTableViewCell.xib */; };
+		0413F7D62EF2AD3E007A44D2 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 0413F7D52EF2AD3E007A44D2 /* Kingfisher */; };
+		0413F7DA2EF2C0D0007A44D2 /* CartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0413F7D92EF2C0D0007A44D2 /* CartViewController.swift */; };
+		0413F7DD2EF2CC45007A44D2 /* CartProductTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0413F7DB2EF2CC45007A44D2 /* CartProductTableViewCell.swift */; };
+		0413F7DE2EF2CC45007A44D2 /* CartProductTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0413F7DC2EF2CC45007A44D2 /* CartProductTableViewCell.xib */; };
+		0418A13A2EF31C7800AB1888 /* CheckOutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0418A1392EF31C7800AB1888 /* CheckOutViewController.swift */; };
+		0418A13D2EF33FA500AB1888 /* OrderHistoryTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0418A13B2EF33FA500AB1888 /* OrderHistoryTableViewCell.swift */; };
+		0418A13E2EF33FA500AB1888 /* OrderHistoryTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0418A13C2EF33FA500AB1888 /* OrderHistoryTableViewCell.xib */; };
+		0418A1412EF3422500AB1888 /* OrderHistoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0418A1402EF3422500AB1888 /* OrderHistoryViewController.swift */; };
+		0418A1432EF34EB600AB1888 /* AuthKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0418A1422EF34EB600AB1888 /* AuthKeys.swift */; };
+		0418A1452EF34F8500AB1888 /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0418A1442EF34F8500AB1888 /* RegisterViewController.swift */; };
+		0418A14C2EF358F600AB1888 /* ProductTabViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0418A14B2EF358F600AB1888 /* ProductTabViewController.swift */; };
+		0421BD822EF16D4A00576A16 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0421BD812EF16D4A00576A16 /* AppDelegate.swift */; };
+		0421BD842EF16D4A00576A16 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0421BD832EF16D4A00576A16 /* SceneDelegate.swift */; };
+		0421BD862EF16D4A00576A16 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0421BD852EF16D4A00576A16 /* LoginViewController.swift */; };
+		0421BD892EF16D4A00576A16 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0421BD872EF16D4A00576A16 /* Main.storyboard */; };
+		0421BD8C2EF16D4A00576A16 /* GroceryApp.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 0421BD8A2EF16D4A00576A16 /* GroceryApp.xcdatamodeld */; };
+		0421BD8E2EF16D4C00576A16 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0421BD8D2EF16D4C00576A16 /* Assets.xcassets */; };
+		0421BD912EF16D4C00576A16 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0421BD8F2EF16D4C00576A16 /* LaunchScreen.storyboard */; };
+		0421BD9C2EF16D4C00576A16 /* GroceryAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0421BD9B2EF16D4C00576A16 /* GroceryAppTests.swift */; };
+		0421BDA62EF16D4C00576A16 /* GroceryAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0421BDA52EF16D4C00576A16 /* GroceryAppUITests.swift */; };
+		0421BDA82EF16D4C00576A16 /* GroceryAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0421BDA72EF16D4C00576A16 /* GroceryAppUITestsLaunchTests.swift */; };
+		04515BED2EF2FC4A00FE66A2 /* CartManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04515BEC2EF2FC4A00FE66A2 /* CartManager.swift */; };
+		0475351D2EF2816A007E65B1 /* ProductModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0475351C2EF2816A007E65B1 /* ProductModel.swift */; };
+		047535222EF286D4007E65B1 /* ApiManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047535212EF286D4007E65B1 /* ApiManager.swift */; };
+		047535252EF286F9007E65B1 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 047535242EF286F9007E65B1 /* Alamofire */; };
+		047535272EF286F9007E65B1 /* AlamofireDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = 047535262EF286F9007E65B1 /* AlamofireDynamic */; };
+		0475352A2EF2873D007E65B1 /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047535292EF2873D007E65B1 /* Constant.swift */; };
+		0475352D2EF29600007E65B1 /* ProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0475352C2EF29600007E65B1 /* ProductViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0421BD982EF16D4C00576A16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0421BD762EF16D4900576A16 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0421BD7D2EF16D4900576A16;
+			remoteInfo = GroceryApp;
+		};
+		0421BDA22EF16D4C00576A16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0421BD762EF16D4900576A16 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0421BD7D2EF16D4900576A16;
+			remoteInfo = GroceryApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0413F7CE2EF2A508007A44D2 /* ProductViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductViewController.swift; sourceTree = "<group>"; };
+		0413F7D02EF2A6B4007A44D2 /* ProductTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductTableViewCell.swift; sourceTree = "<group>"; };
+		0413F7D12EF2A6B4007A44D2 /* ProductTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ProductTableViewCell.xib; sourceTree = "<group>"; };
+		0413F7D92EF2C0D0007A44D2 /* CartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartViewController.swift; sourceTree = "<group>"; };
+		0413F7DB2EF2CC45007A44D2 /* CartProductTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartProductTableViewCell.swift; sourceTree = "<group>"; };
+		0413F7DC2EF2CC45007A44D2 /* CartProductTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CartProductTableViewCell.xib; sourceTree = "<group>"; };
+		0418A1392EF31C7800AB1888 /* CheckOutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckOutViewController.swift; sourceTree = "<group>"; };
+		0418A13B2EF33FA500AB1888 /* OrderHistoryTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderHistoryTableViewCell.swift; sourceTree = "<group>"; };
+		0418A13C2EF33FA500AB1888 /* OrderHistoryTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = OrderHistoryTableViewCell.xib; sourceTree = "<group>"; };
+		0418A1402EF3422500AB1888 /* OrderHistoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderHistoryViewController.swift; sourceTree = "<group>"; };
+		0418A1422EF34EB600AB1888 /* AuthKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthKeys.swift; sourceTree = "<group>"; };
+		0418A1442EF34F8500AB1888 /* RegisterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewController.swift; sourceTree = "<group>"; };
+		0418A14B2EF358F600AB1888 /* ProductTabViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductTabViewController.swift; sourceTree = "<group>"; };
+		0421BD7E2EF16D4900576A16 /* GroceryApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GroceryApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0421BD812EF16D4A00576A16 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0421BD832EF16D4A00576A16 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		0421BD852EF16D4A00576A16 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		0421BD882EF16D4A00576A16 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		0421BD8B2EF16D4A00576A16 /* GroceryApp.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = GroceryApp.xcdatamodel; sourceTree = "<group>"; };
+		0421BD8D2EF16D4C00576A16 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0421BD902EF16D4C00576A16 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		0421BD922EF16D4C00576A16 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0421BD972EF16D4C00576A16 /* GroceryAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GroceryAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0421BD9B2EF16D4C00576A16 /* GroceryAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryAppTests.swift; sourceTree = "<group>"; };
+		0421BDA12EF16D4C00576A16 /* GroceryAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GroceryAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0421BDA52EF16D4C00576A16 /* GroceryAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryAppUITests.swift; sourceTree = "<group>"; };
+		0421BDA72EF16D4C00576A16 /* GroceryAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		04515BEC2EF2FC4A00FE66A2 /* CartManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartManager.swift; sourceTree = "<group>"; };
+		0475351C2EF2816A007E65B1 /* ProductModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductModel.swift; sourceTree = "<group>"; };
+		047535212EF286D4007E65B1 /* ApiManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiManager.swift; sourceTree = "<group>"; };
+		047535292EF2873D007E65B1 /* Constant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
+		0475352C2EF29600007E65B1 /* ProductViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0421BD7B2EF16D4900576A16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0413F7D62EF2AD3E007A44D2 /* Kingfisher in Frameworks */,
+				047535252EF286F9007E65B1 /* Alamofire in Frameworks */,
+				047535272EF286F9007E65B1 /* AlamofireDynamic in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0421BD942EF16D4C00576A16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0421BD9E2EF16D4C00576A16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0413F7D72EF2C07A007A44D2 /* ProductList */ = {
+			isa = PBXGroup;
+			children = (
+				0413F7CE2EF2A508007A44D2 /* ProductViewController.swift */,
+				0413F7D02EF2A6B4007A44D2 /* ProductTableViewCell.swift */,
+				0413F7D12EF2A6B4007A44D2 /* ProductTableViewCell.xib */,
+			);
+			path = ProductList;
+			sourceTree = "<group>";
+		};
+		0413F7D82EF2C088007A44D2 /* CartProduct */ = {
+			isa = PBXGroup;
+			children = (
+				0413F7D92EF2C0D0007A44D2 /* CartViewController.swift */,
+				0413F7DB2EF2CC45007A44D2 /* CartProductTableViewCell.swift */,
+				0413F7DC2EF2CC45007A44D2 /* CartProductTableViewCell.xib */,
+			);
+			path = CartProduct;
+			sourceTree = "<group>";
+		};
+		0418A1382EF31C4100AB1888 /* CheckOut */ = {
+			isa = PBXGroup;
+			children = (
+				0418A1392EF31C7800AB1888 /* CheckOutViewController.swift */,
+			);
+			name = CheckOut;
+			sourceTree = "<group>";
+		};
+		0418A13F2EF341EA00AB1888 /* OrderHistory */ = {
+			isa = PBXGroup;
+			children = (
+				0418A13C2EF33FA500AB1888 /* OrderHistoryTableViewCell.xib */,
+				0418A13B2EF33FA500AB1888 /* OrderHistoryTableViewCell.swift */,
+				0418A1402EF3422500AB1888 /* OrderHistoryViewController.swift */,
+			);
+			name = OrderHistory;
+			sourceTree = "<group>";
+		};
+		0418A1462EF3577400AB1888 /* Tab */ = {
+			isa = PBXGroup;
+			children = (
+				0418A14B2EF358F600AB1888 /* ProductTabViewController.swift */,
+			);
+			name = Tab;
+			sourceTree = "<group>";
+		};
+		0421BD752EF16D4900576A16 = {
+			isa = PBXGroup;
+			children = (
+				0421BD802EF16D4900576A16 /* GroceryApp */,
+				0421BD9A2EF16D4C00576A16 /* GroceryAppTests */,
+				0421BDA42EF16D4C00576A16 /* GroceryAppUITests */,
+				0421BD7F2EF16D4900576A16 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0421BD7F2EF16D4900576A16 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0421BD7E2EF16D4900576A16 /* GroceryApp.app */,
+				0421BD972EF16D4C00576A16 /* GroceryAppTests.xctest */,
+				0421BDA12EF16D4C00576A16 /* GroceryAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0421BD802EF16D4900576A16 /* GroceryApp */ = {
+			isa = PBXGroup;
+			children = (
+				0418A1462EF3577400AB1888 /* Tab */,
+				047535282EF28727007E65B1 /* Constant */,
+				0475351E2EF28648007E65B1 /* ApiManager */,
+				045E08A02EF1D79A007EC6EE /* Product */,
+				0421BDB82EF16E9900576A16 /* Login */,
+				0421BDB62EF16D9B00576A16 /* Resources */,
+				0421BDB52EF16D8000576A16 /* Storyboard */,
+				0421BDB42EF16D6100576A16 /* Application */,
+				0421BD922EF16D4C00576A16 /* Info.plist */,
+				0421BD8A2EF16D4A00576A16 /* GroceryApp.xcdatamodeld */,
+			);
+			path = GroceryApp;
+			sourceTree = "<group>";
+		};
+		0421BD9A2EF16D4C00576A16 /* GroceryAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				0421BD9B2EF16D4C00576A16 /* GroceryAppTests.swift */,
+			);
+			path = GroceryAppTests;
+			sourceTree = "<group>";
+		};
+		0421BDA42EF16D4C00576A16 /* GroceryAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				0421BDA52EF16D4C00576A16 /* GroceryAppUITests.swift */,
+				0421BDA72EF16D4C00576A16 /* GroceryAppUITestsLaunchTests.swift */,
+			);
+			path = GroceryAppUITests;
+			sourceTree = "<group>";
+		};
+		0421BDB42EF16D6100576A16 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				0421BD832EF16D4A00576A16 /* SceneDelegate.swift */,
+				0421BD812EF16D4A00576A16 /* AppDelegate.swift */,
+			);
+			name = Application;
+			sourceTree = "<group>";
+		};
+		0421BDB52EF16D8000576A16 /* Storyboard */ = {
+			isa = PBXGroup;
+			children = (
+				0421BD8F2EF16D4C00576A16 /* LaunchScreen.storyboard */,
+				0421BD872EF16D4A00576A16 /* Main.storyboard */,
+			);
+			path = Storyboard;
+			sourceTree = "<group>";
+		};
+		0421BDB62EF16D9B00576A16 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0421BD8D2EF16D4C00576A16 /* Assets.xcassets */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		0421BDB82EF16E9900576A16 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				0421BD852EF16D4A00576A16 /* LoginViewController.swift */,
+				0418A1422EF34EB600AB1888 /* AuthKeys.swift */,
+				0418A1442EF34F8500AB1888 /* RegisterViewController.swift */,
+			);
+			name = Login;
+			sourceTree = "<group>";
+		};
+		045E08A02EF1D79A007EC6EE /* Product */ = {
+			isa = PBXGroup;
+			children = (
+				0475352B2EF295E3007E65B1 /* ViewModel */,
+				047535192EF280B9007E65B1 /* Model */,
+				045E08A12EF1D7A7007EC6EE /* View */,
+			);
+			path = Product;
+			sourceTree = "<group>";
+		};
+		045E08A12EF1D7A7007EC6EE /* View */ = {
+			isa = PBXGroup;
+			children = (
+				0418A13F2EF341EA00AB1888 /* OrderHistory */,
+				0418A1382EF31C4100AB1888 /* CheckOut */,
+				0413F7D82EF2C088007A44D2 /* CartProduct */,
+				0413F7D72EF2C07A007A44D2 /* ProductList */,
+			);
+			name = View;
+			sourceTree = "<group>";
+		};
+		047535192EF280B9007E65B1 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				0475351C2EF2816A007E65B1 /* ProductModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		0475351E2EF28648007E65B1 /* ApiManager */ = {
+			isa = PBXGroup;
+			children = (
+				047535212EF286D4007E65B1 /* ApiManager.swift */,
+				04515BEC2EF2FC4A00FE66A2 /* CartManager.swift */,
+			);
+			name = ApiManager;
+			sourceTree = "<group>";
+		};
+		047535282EF28727007E65B1 /* Constant */ = {
+			isa = PBXGroup;
+			children = (
+				047535292EF2873D007E65B1 /* Constant.swift */,
+			);
+			path = Constant;
+			sourceTree = "<group>";
+		};
+		0475352B2EF295E3007E65B1 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				0475352C2EF29600007E65B1 /* ProductViewModel.swift */,
+			);
+			name = ViewModel;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0421BD7D2EF16D4900576A16 /* GroceryApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0421BDAB2EF16D4D00576A16 /* Build configuration list for PBXNativeTarget "GroceryApp" */;
+			buildPhases = (
+				0421BD7A2EF16D4900576A16 /* Sources */,
+				0421BD7B2EF16D4900576A16 /* Frameworks */,
+				0421BD7C2EF16D4900576A16 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GroceryApp;
+			packageProductDependencies = (
+				047535242EF286F9007E65B1 /* Alamofire */,
+				047535262EF286F9007E65B1 /* AlamofireDynamic */,
+				0413F7D52EF2AD3E007A44D2 /* Kingfisher */,
+			);
+			productName = GroceryApp;
+			productReference = 0421BD7E2EF16D4900576A16 /* GroceryApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0421BD962EF16D4C00576A16 /* GroceryAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0421BDAE2EF16D4D00576A16 /* Build configuration list for PBXNativeTarget "GroceryAppTests" */;
+			buildPhases = (
+				0421BD932EF16D4C00576A16 /* Sources */,
+				0421BD942EF16D4C00576A16 /* Frameworks */,
+				0421BD952EF16D4C00576A16 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0421BD992EF16D4C00576A16 /* PBXTargetDependency */,
+			);
+			name = GroceryAppTests;
+			productName = GroceryAppTests;
+			productReference = 0421BD972EF16D4C00576A16 /* GroceryAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0421BDA02EF16D4C00576A16 /* GroceryAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0421BDB12EF16D4D00576A16 /* Build configuration list for PBXNativeTarget "GroceryAppUITests" */;
+			buildPhases = (
+				0421BD9D2EF16D4C00576A16 /* Sources */,
+				0421BD9E2EF16D4C00576A16 /* Frameworks */,
+				0421BD9F2EF16D4C00576A16 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0421BDA32EF16D4C00576A16 /* PBXTargetDependency */,
+			);
+			name = GroceryAppUITests;
+			productName = GroceryAppUITests;
+			productReference = 0421BDA12EF16D4C00576A16 /* GroceryAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0421BD762EF16D4900576A16 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					0421BD7D2EF16D4900576A16 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					0421BD962EF16D4C00576A16 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 0421BD7D2EF16D4900576A16;
+					};
+					0421BDA02EF16D4C00576A16 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 0421BD7D2EF16D4900576A16;
+					};
+				};
+			};
+			buildConfigurationList = 0421BD792EF16D4900576A16 /* Build configuration list for PBXProject "GroceryApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0421BD752EF16D4900576A16;
+			packageReferences = (
+				047535232EF286F9007E65B1 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				0413F7D42EF2AD3E007A44D2 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
+			productRefGroup = 0421BD7F2EF16D4900576A16 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0421BD7D2EF16D4900576A16 /* GroceryApp */,
+				0421BD962EF16D4C00576A16 /* GroceryAppTests */,
+				0421BDA02EF16D4C00576A16 /* GroceryAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0421BD7C2EF16D4900576A16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0421BD912EF16D4C00576A16 /* LaunchScreen.storyboard in Resources */,
+				0413F7DE2EF2CC45007A44D2 /* CartProductTableViewCell.xib in Resources */,
+				0413F7D32EF2A6B4007A44D2 /* ProductTableViewCell.xib in Resources */,
+				0421BD8E2EF16D4C00576A16 /* Assets.xcassets in Resources */,
+				0421BD892EF16D4A00576A16 /* Main.storyboard in Resources */,
+				0418A13E2EF33FA500AB1888 /* OrderHistoryTableViewCell.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0421BD952EF16D4C00576A16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0421BD9F2EF16D4C00576A16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0421BD7A2EF16D4900576A16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0418A1412EF3422500AB1888 /* OrderHistoryViewController.swift in Sources */,
+				047535222EF286D4007E65B1 /* ApiManager.swift in Sources */,
+				0475352A2EF2873D007E65B1 /* Constant.swift in Sources */,
+				0421BD862EF16D4A00576A16 /* LoginViewController.swift in Sources */,
+				0418A1432EF34EB600AB1888 /* AuthKeys.swift in Sources */,
+				0413F7DD2EF2CC45007A44D2 /* CartProductTableViewCell.swift in Sources */,
+				0418A14C2EF358F600AB1888 /* ProductTabViewController.swift in Sources */,
+				0475352D2EF29600007E65B1 /* ProductViewModel.swift in Sources */,
+				0421BD822EF16D4A00576A16 /* AppDelegate.swift in Sources */,
+				0421BD842EF16D4A00576A16 /* SceneDelegate.swift in Sources */,
+				0413F7CF2EF2A508007A44D2 /* ProductViewController.swift in Sources */,
+				04515BED2EF2FC4A00FE66A2 /* CartManager.swift in Sources */,
+				0413F7DA2EF2C0D0007A44D2 /* CartViewController.swift in Sources */,
+				0418A1452EF34F8500AB1888 /* RegisterViewController.swift in Sources */,
+				0418A13A2EF31C7800AB1888 /* CheckOutViewController.swift in Sources */,
+				0413F7D22EF2A6B4007A44D2 /* ProductTableViewCell.swift in Sources */,
+				0475351D2EF2816A007E65B1 /* ProductModel.swift in Sources */,
+				0421BD8C2EF16D4A00576A16 /* GroceryApp.xcdatamodeld in Sources */,
+				0418A13D2EF33FA500AB1888 /* OrderHistoryTableViewCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0421BD932EF16D4C00576A16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0421BD9C2EF16D4C00576A16 /* GroceryAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0421BD9D2EF16D4C00576A16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0421BDA82EF16D4C00576A16 /* GroceryAppUITestsLaunchTests.swift in Sources */,
+				0421BDA62EF16D4C00576A16 /* GroceryAppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0421BD992EF16D4C00576A16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0421BD7D2EF16D4900576A16 /* GroceryApp */;
+			targetProxy = 0421BD982EF16D4C00576A16 /* PBXContainerItemProxy */;
+		};
+		0421BDA32EF16D4C00576A16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0421BD7D2EF16D4900576A16 /* GroceryApp */;
+			targetProxy = 0421BDA22EF16D4C00576A16 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		0421BD872EF16D4A00576A16 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0421BD882EF16D4A00576A16 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		0421BD8F2EF16D4C00576A16 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0421BD902EF16D4C00576A16 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0421BDA92EF16D4C00576A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0421BDAA2EF16D4D00576A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0421BDAC2EF16D4D00576A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GroceryApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GroceryApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0421BDAD2EF16D4D00576A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GroceryApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GroceryApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0421BDAF2EF16D4D00576A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GroceryAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GroceryApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GroceryApp";
+			};
+			name = Debug;
+		};
+		0421BDB02EF16D4D00576A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GroceryAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GroceryApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GroceryApp";
+			};
+			name = Release;
+		};
+		0421BDB22EF16D4D00576A16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GroceryAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GroceryApp;
+			};
+			name = Debug;
+		};
+		0421BDB32EF16D4D00576A16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GroceryAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GroceryApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0421BD792EF16D4900576A16 /* Build configuration list for PBXProject "GroceryApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0421BDA92EF16D4C00576A16 /* Debug */,
+				0421BDAA2EF16D4D00576A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0421BDAB2EF16D4D00576A16 /* Build configuration list for PBXNativeTarget "GroceryApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0421BDAC2EF16D4D00576A16 /* Debug */,
+				0421BDAD2EF16D4D00576A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0421BDAE2EF16D4D00576A16 /* Build configuration list for PBXNativeTarget "GroceryAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0421BDAF2EF16D4D00576A16 /* Debug */,
+				0421BDB02EF16D4D00576A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0421BDB12EF16D4D00576A16 /* Build configuration list for PBXNativeTarget "GroceryAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0421BDB22EF16D4D00576A16 /* Debug */,
+				0421BDB32EF16D4D00576A16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0413F7D42EF2AD3E007A44D2 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.6.2;
+			};
+		};
+		047535232EF286F9007E65B1 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0413F7D52EF2AD3E007A44D2 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0413F7D42EF2AD3E007A44D2 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		047535242EF286F9007E65B1 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 047535232EF286F9007E65B1 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		047535262EF286F9007E65B1 /* AlamofireDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 047535232EF286F9007E65B1 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = AlamofireDynamic;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		0421BD8A2EF16D4A00576A16 /* GroceryApp.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				0421BD8B2EF16D4A00576A16 /* GroceryApp.xcdatamodel */,
+			);
+			currentVersion = 0421BD8B2EF16D4A00576A16 /* GroceryApp.xcdatamodel */;
+			path = GroceryApp.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 0421BD762EF16D4900576A16 /* Project object */;
+}
